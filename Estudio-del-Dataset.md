@@ -35,4 +35,4 @@ A continuación, se presenta un resumen de las tablas principales del dataset TP
 
 Este análisis inicial nos ha proporcionado una comprensión sólida de la estructura y contenido del dataset TPCH_SF1. Con esta base, estamos preparados para avanzar a la siguiente etapa del proyecto, que consiste en la creación de la capa de datos RAW.
 
-[Volver al Home](https://github.com/tu-repositorio/wiki/Home)
+[Volver al Home](https://github.com/Nvkn/dbt-project/wiki/Home)
