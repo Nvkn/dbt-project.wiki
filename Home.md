@@ -8,7 +8,7 @@ Este repositorio contiene la documentación completa del proyecto final del Boot
 
 El proyecto se divide en varias partes, cada una con objetivos específicos que abarcan desde la creación de una capa de datos RAW hasta la generación de dashboards analíticos. A continuación se presentan las partes del proyecto y sus respectivos objetivos:
 
-- [Parte A: Estudio del Dataset](https://github.com/tu-repositorio/wiki/Estudio-del-Dataset)
+- [Parte A: Estudio del Dataset](https://github.com/Nvkn/dbt-project/wiki/Estudio-del-Dataset)
   - Realizar un análisis inicial del dataset proporcionado para entender la información y la estructura de las tablas.
 
 - [Parte B: Capa de Datos RAW](https://github.com/tu-repositorio/wiki/Capa-de-Datos-RAW)
@@ -39,8 +39,8 @@ El proyecto se divide en varias partes, cada una con objetivos específicos que 
 
 ## Navegación de la Wiki
 
-- [Home](https://github.com/tu-repositorio/wiki/Home)
-- [Estudio del Dataset](https://github.com/tu-repositorio/wiki/Estudio-del-Dataset)
+- [Home](https://github.com/Nvkn/dbt-project/wiki/Home)
+- [Estudio del Dataset](https://github.com/Nvkn/dbt-project/wiki/Estudio-del-Dataset)
 - [Capa de Datos RAW](https://github.com/tu-repositorio/wiki/Capa-de-Datos-RAW)
 - [Capa de Datos Intermedia](https://github.com/tu-repositorio/wiki/Capa-de-Datos-Intermedia)
 - [Capa de Datos Analítica](https://github.com/tu-repositorio/wiki/Capa-de-Datos-Anal%C3%ADtica)
