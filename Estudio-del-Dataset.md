@@ -1,5 +1,3 @@
-# Parte A: Estudio del Dataset
-
 ## Introducción
 
 En esta sección realizaremos un análisis inicial del conjunto de datos proporcionado por Snowflake TPCH_SF1. El objetivo es entender la información y la estructura de las tablas, lo que nos permitirá planificar y ejecutar adecuadamente las siguientes etapas del proyecto.
